@@ -1,8 +1,10 @@
 # [Miss Rose Bot](https://t.me/MissRose_bot)
 
-### Deploy
+Deploy to Heroku using Deploy Button.
 
-[![Deploy](https://camo.githubusercontent.com/denki307/Rose)](https://dashboard.heroku.com/new?template=https%3A%2F%2Fgithub.com%2FFayasKKD%2FMiss-Rose-Bot)
+<p align="center"><a href="https://dashboard.heroku.com/new?template=https://github.com/denki307/Rose"> <img src="https://img.shields.io/badge/Deploy%20On%20Heroku-purple?style=for-the-badge&logo=heroku" width="220" height="38.45"/></a></p>
+
+
 
 ### Credits
 
